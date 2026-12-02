@@ -1,0 +1,115 @@
+[gd_scene format=3 uid="uid://4lmp8t42xkf3"]
+
+[ext_resource type="Texture2D" uid="uid://1alq6fx5eq2f" path="res://assets/france/france_regions-black_white.png" id="1_3huf6"]
+[ext_resource type="Script" uid="uid://jhku3awqgmhu" path="res://scripts/Regions.cs" id="1_j5iop"]
+[ext_resource type="Texture2D" uid="uid://dqjst6inyd4ej" path="res://assets/france/france_region-normandie.png" id="2_ul3vj"]
+[ext_resource type="Texture2D" uid="uid://bcgkoime20dj3" path="res://assets/france/france_region-hauts_de_france.png" id="3_p0yxo"]
+[ext_resource type="Texture2D" uid="uid://bvrl5g8k3g52v" path="res://assets/france/france_region-grand_est.png" id="4_uugxq"]
+[ext_resource type="Texture2D" uid="uid://deeb5b0gitfb0" path="res://assets/france/france_region-ile_de_france.png" id="5_j5iop"]
+[ext_resource type="Texture2D" uid="uid://b5vuq418m636j" path="res://assets/france/france_region-bretagne.png" id="6_6decr"]
+[ext_resource type="Texture2D" uid="uid://gfcca8l0q2kv" path="res://assets/france/france_region-centre_val_de_loire.png" id="7_smhub"]
+[ext_resource type="Texture2D" uid="uid://b1fuqnopyqw4t" path="res://assets/france/france_region-pays_de_la_loire.png" id="8_fhco6"]
+[ext_resource type="Texture2D" uid="uid://deaebag23w1p5" path="res://assets/france/france_region-bourgogne_franche_comte.png" id="9_2w5we"]
+[ext_resource type="Texture2D" uid="uid://ct1tia7n7krv5" path="res://assets/france/france_region-nouvelle_aquitaine.png" id="10_4ihlv"]
+[ext_resource type="Texture2D" uid="uid://dgd8kdk8nhsat" path="res://assets/france/france_region-auvergne_rhone_alpes.png" id="11_25myt"]
+[ext_resource type="Texture2D" uid="uid://cv62kuwkc715e" path="res://assets/france/france_region-occitanie.png" id="12_7te6m"]
+[ext_resource type="Texture2D" uid="uid://dpxb2pqt1023l" path="res://assets/france/france_region-provence_alpes_cote_d_azur.png" id="13_xwl6i"]
+[ext_resource type="Texture2D" uid="uid://dnm1aelsn5j6i" path="res://assets/france/france_region-corse.png" id="14_uugxq"]
+[ext_resource type="Script" uid="uid://d4evr6wj2hxom" path="res://scripts/RegionLabel.cs" id="16_6decr"]
+
+[node name="france" type="Control" unique_id=869960777]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="regions" type="Control" parent="." unique_id=746834820]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_j5iop")
+
+[node name="france_regions-black_white" type="Sprite2D" parent="regions" unique_id=979613599]
+texture = ExtResource("1_3huf6")
+
+[node name="france_region-normandie" type="Sprite2D" parent="regions" unique_id=1671407323]
+position = Vector2(-81, -145.99998)
+scale = Vector2(0.59821427, 0.62499994)
+texture = ExtResource("2_ul3vj")
+
+[node name="france_region-hauts_de_france" type="Sprite2D" parent="regions" unique_id=1923153100]
+position = Vector2(23.999952, -191)
+scale = Vector2(0.6060608, 0.5858585)
+texture = ExtResource("3_p0yxo")
+
+[node name="france_region-grand_est" type="Sprite2D" parent="regions" unique_id=1135918660]
+position = Vector2(128.00002, -132.5)
+scale = Vector2(0.65648866, 0.6603054)
+texture = ExtResource("4_uugxq")
+
+[node name="france_region-ile_de_france" type="Sprite2D" parent="regions" unique_id=1396747492]
+position = Vector2(9.999993, -128.5)
+scale = Vector2(0.44311377, 0.4371258)
+texture = ExtResource("5_j5iop")
+
+[node name="france_region-bretagne" type="Sprite2D" parent="regions" unique_id=2089490256]
+position = Vector2(-187.5, -97.43749)
+scale = Vector2(0.6651584, 0.6385747)
+texture = ExtResource("6_6decr")
+
+[node name="france_region-centre_val_de_loire" type="Sprite2D" parent="regions" unique_id=318971480]
+position = Vector2(-21.99998, -73)
+scale = Vector2(0.735632, 0.781609)
+texture = ExtResource("7_smhub")
+
+[node name="france_region-pays_de_la_loire" type="Sprite2D" parent="regions" unique_id=936253912]
+position = Vector2(-110.94983, -58.957478)
+rotation = 0.05235988
+scale = Vector2(0.6702127, 0.69105065)
+texture = ExtResource("8_fhco6")
+
+[node name="france_region-bourgogne_franche_comte" type="Sprite2D" parent="regions" unique_id=1984617267]
+position = Vector2(98.250015, -55.500008)
+scale = Vector2(0.7041286, 0.70183486)
+texture = ExtResource("9_2w5we")
+
+[node name="france_region-nouvelle_aquitaine" type="Sprite2D" parent="regions" unique_id=810689383]
+position = Vector2(-77.999985, 63.96483)
+scale = Vector2(0.818819, 0.84532964)
+texture = ExtResource("10_4ihlv")
+
+[node name="france_region-auvergne_rhone_alpes" type="Sprite2D" parent="regions" unique_id=2016921967]
+position = Vector2(87.078125, 42.999992)
+scale = Vector2(0.7295387, 0.7777777)
+texture = ExtResource("11_25myt")
+
+[node name="france_region-occitanie" type="Sprite2D" parent="regions" unique_id=278063316]
+position = Vector2(2.5000305, 134.50002)
+scale = Vector2(0.65845066, 0.7147887)
+texture = ExtResource("12_7te6m")
+
+[node name="france_region-provence_alpes_cote_d_azur" type="Sprite2D" parent="regions" unique_id=2022876885]
+position = Vector2(134.00002, 115.68749)
+scale = Vector2(0.6697863, 0.7092245)
+texture = ExtResource("13_xwl6i")
+
+[node name="france_region-corse" type="Sprite2D" parent="regions" unique_id=663146415]
+position = Vector2(217.5, 210.5)
+scale = Vector2(1.0089285, 1.0446428)
+texture = ExtResource("14_uugxq")
+
+[node name="region_label" type="Label" parent="." unique_id=1420882076]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -125.0
+offset_top = 250.0
+offset_right = 125.0
+offset_bottom = 300.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("16_6decr")

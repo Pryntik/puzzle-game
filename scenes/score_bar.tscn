@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://blqoc8adi34me"]
+
+[ext_resource type="Texture2D" uid="uid://by8563hbgnq52" path="res://assets/icon/coin.png" id="1_4vrpf"]
+[ext_resource type="Script" uid="uid://bacvqap2xko0w" path="res://scripts/ScoreBar.cs" id="1_fbi37"]
+[ext_resource type="Script" uid="uid://brv3mavmft6rl" path="res://scripts/Coin.cs" id="2_f8ymr"]
+[ext_resource type="Texture2D" uid="uid://b0bcjkmyiat5w" path="res://assets/icon/heart.png" id="3_f8ymr"]
+[ext_resource type="Texture2D" uid="uid://m6wmenxqfbjq" path="res://assets/icon/timer.png" id="3_k56u6"]
+[ext_resource type="Script" uid="uid://cbflopc640fq7" path="res://scripts/Heart.cs" id="4_vqcqe"]
+[ext_resource type="Script" uid="uid://cji1ra1nuifx6" path="res://scripts/Timer.cs" id="6_fbi37"]
+
+[node name="score_bar" type="Panel" unique_id=1569163446]
+offset_left = -570.0
+offset_top = -320.0
+offset_right = -310.0
+offset_bottom = -270.0
+script = ExtResource("1_fbi37")
+
+[node name="container" type="HBoxContainer" parent="." unique_id=199367118]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(10, 0)
+theme_override_constants/separation = 15
+
+[node name="coin_icon" type="TextureRect" parent="container" unique_id=157735163]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+offset_transform_scale = Vector2(0.5, 0.5)
+offset_transform_visual_only = false
+texture = ExtResource("1_4vrpf")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="coin_value" type="Label" parent="container" unique_id=692456658]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_font_sizes/font_size = 16
+text = "0"
+vertical_alignment = 1
+script = ExtResource("2_f8ymr")
+
+[node name="heart_icon" type="TextureRect" parent="container" unique_id=1646638321]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+offset_transform_enabled = true
+texture = ExtResource("3_f8ymr")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="heart_value" type="Label" parent="container" unique_id=1152661431]
+layout_mode = 2
+text = "0"
+script = ExtResource("4_vqcqe")
+
+[node name="timer_icon" type="TextureRect" parent="container" unique_id=584405928]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+offset_transform_enabled = true
+texture = ExtResource("3_k56u6")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="timer_value" type="Label" parent="container" unique_id=411573143]
+layout_mode = 2
+text = "0"
+script = ExtResource("6_fbi37")
